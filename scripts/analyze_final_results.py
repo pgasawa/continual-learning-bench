@@ -30,6 +30,7 @@ TASK_ALIASES = {}
 TASKS_EXCLUDED_FROM_ANALYSIS = []
 
 DEFAULT_RUN_NAMES = {
+    "past-transfer-v1",
     "icl-gpt-5.4",
     "icl-gemini-3-flash",
     "ace-gpt-5.4",

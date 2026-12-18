@@ -47,6 +47,9 @@ MODEL_DISPLAY = {
 
 def parse_run_name(run_name: str) -> tuple[str, str, str, str]:
     """Return (system_label, system_class, model, display_name) for a run_name slug."""
+    if run_name == "past-transfer-v1":
+        model = "GPT-6.2 Astra + online estimators"
+        return "past.dev Transfer", "past-transfer", model, f"past.dev Transfer · {model}"
     for prefix, label, cls in SYSTEM_DEFS:
         if run_name == prefix or run_name.startswith(prefix + "-"):
             model_slug = run_name[len(prefix) :].lstrip("-")
