@@ -1,0 +1,223 @@
+{
+  "kind": "run_all_manifest",
+  "run_name": "rika-gemini-3-flash",
+  "run_slug": "rika-gemini-3-flash",
+  "run_group_id": "2026-12-22T07-40-42.876182Z_run-all",
+  "system": "rika",
+  "system_args": [],
+  "started_at": "2026-12-22T07:40:42.876201+00:00",
+  "finished_at": "2026-12-23T07:52:35.385957+00:00",
+  "status": "completed",
+  "poll_interval_ms": 2000,
+  "manifest_path": "final_results/runs/rika-gemini-3-flash/manifest.json",
+  "final_results_dir": "final_results/runs/rika-gemini-3-flash",
+  "logs_dir": "final_results/runs/rika-gemini-3-flash/logs",
+  "current_batch_id": "2026-12-23T07-26-13.867822Z_run-all",
+  "tasks": [
+    {
+      "task": "blind_spectrum_monitoring",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T03:00:34.031577+00:00",
+      "finished_at": "2026-12-23T07:09:18.311286+00:00",
+      "exit_code": 0,
+      "duration_seconds": 14924.15,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/blind_spectrum_monitoring.log",
+      "live_manifest_path": "results/blind_spectrum_monitoring/live/2026-12-23T03-00-34.030800Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/blind_spectrum_monitoring.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/blind_spectrum_monitoring.json.gz",
+      "batch_id": "2026-12-23T03-00-34.030800Z_run-all",
+      "headline": {
+        "cumulative_gain": 12.4176,
+        "total_reward": 32.1773,
+        "mean_latency_seconds": 51.43592,
+        "total_cost_usd": 5.815867
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/blind_spectrum_monitoring.json.gz"
+    },
+    {
+      "task": "codebase_adaptation",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T05:53:50.199944+00:00",
+      "finished_at": "2026-12-23T06:54:47.873946+00:00",
+      "exit_code": 0,
+      "duration_seconds": 3657.64,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/codebase_adaptation.log",
+      "live_manifest_path": "results/codebase_adaptation/live/2026-12-23T05-53-50.198859Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/codebase_adaptation.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/codebase_adaptation.json.gz",
+      "batch_id": "2026-12-23T05-53-50.198859Z_run-all",
+      "headline": {
+        "cumulative_gain": 0.55,
+        "total_reward": 7.15,
+        "mean_latency_seconds": 103.815541,
+        "total_cost_usd": 2.0669564
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/codebase_adaptation.json.gz"
+    },
+    {
+      "task": "cohort_studies",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-22T09:38:31.148711+00:00",
+      "finished_at": "2026-12-22T11:12:54.862471+00:00",
+      "exit_code": 0,
+      "duration_seconds": 5663.63,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/cohort_studies.log",
+      "live_manifest_path": "results/cohort_studies/live/2026-12-22T09-38-31.147786Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/cohort_studies.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/cohort_studies.json.gz",
+      "batch_id": "2026-12-22T09-38-31.147786Z_run-all",
+      "headline": {
+        "cumulative_gain": 0.526056,
+        "total_reward": -0.995925,
+        "mean_latency_seconds": 177.956789,
+        "total_cost_usd": 4.2362072
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/cohort_studies.json.gz"
+    },
+    {
+      "task": "database_exploration",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-22T17:29:12.308394+00:00",
+      "finished_at": "2026-12-22T20:22:16.703153+00:00",
+      "exit_code": 0,
+      "duration_seconds": 10384.48,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/database_exploration.log",
+      "live_manifest_path": "results/database_exploration/live/2026-12-22T17-29-12.307540Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/database_exploration.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/database_exploration.json.gz",
+      "batch_id": "2026-12-22T17-29-12.307540Z_run-all",
+      "headline": {
+        "cumulative_gain": 12.7599,
+        "total_reward": 16.2266,
+        "mean_latency_seconds": 45.099447,
+        "total_cost_usd": 3.8165482
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/database_exploration.json.gz"
+    },
+    {
+      "task": "exploitable_poker",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-22T07:40:42.877130+00:00",
+      "finished_at": "2026-12-22T09:32:00.198371+00:00",
+      "exit_code": 0,
+      "duration_seconds": 6677.25,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/exploitable_poker.log",
+      "live_manifest_path": "results/exploitable_poker/live/2026-12-22T07-40-42.876182Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/exploitable_poker.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/exploitable_poker.json.gz",
+      "batch_id": "2026-12-22T07-40-42.876182Z_run-all",
+      "headline": {
+        "cumulative_gain": 78.42,
+        "total_reward": 158.92,
+        "mean_latency_seconds": 23.836851,
+        "total_cost_usd": 4.4996488
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/exploitable_poker.json.gz"
+    },
+    {
+      "task": "sales_prediction",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T07:26:13.869122+00:00",
+      "finished_at": "2026-12-23T07:52:35.336864+00:00",
+      "exit_code": 0,
+      "duration_seconds": 1581.43,
+      "log_path": "final_results/runs/rika-gemini-3-flash/logs/sales_prediction.log",
+      "live_manifest_path": "results/sales_prediction/live/2026-12-23T07-26-13.867822Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gemini-3-flash/tasks/sales_prediction.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gemini-3-flash/tasks/sales_prediction.json.gz",
+      "batch_id": "2026-12-23T07-26-13.867822Z_run-all",
+      "headline": {
+        "cumulative_gain": 3.2419,
+        "total_reward": 9.2738,
+        "mean_latency_seconds": 86.172774,
+        "total_cost_usd": 1.033706
+      },
+      "raw_summary_path": "final_results/runs/rika-gemini-3-flash/tasks/sales_prediction.json.gz"
+    }
+  ],
+  "task_artifacts": null,
+  "task_artifacts_path": "final_results/runs/rika-gemini-3-flash/task_artifacts.json.gz",
+  "batches": [
+    {
+      "batch_id": "2026-12-22T07-40-42.876182Z_run-all",
+      "run_group_id": "2026-12-22T07-40-42.876182Z_run-all",
+      "mode": "initial",
+      "tasks_run": [
+        "exploitable_poker"
+      ],
+      "tasks_passed": [
+        "exploitable_poker"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T07:40:42.876201+00:00",
+      "finished_at": "2026-12-22T09:32:00.283447+00:00"
+    },
+    {
+      "batch_id": "2026-12-22T09-38-31.147786Z_run-all",
+      "run_group_id": "2026-12-22T09-38-31.147786Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "cohort_studies"
+      ],
+      "tasks_passed": [
+        "cohort_studies"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T09:38:31.147804+00:00",
+      "finished_at": "2026-12-22T11:12:54.937458+00:00"
+    },
+    {
+      "batch_id": "2026-12-22T08-12-42.280012Z_run-all",
+      "run_group_id": "2026-12-22T08-12-42.280012Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "database_exploration"
+      ],
+      "tasks_passed": [
+        "database_exploration"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T08:12:42.280028+00:00",
+      "finished_at": "2026-12-22T11:00:18.168377+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T05-53-50.198859Z_run-all",
+      "run_group_id": "2026-12-23T05-53-50.198859Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "codebase_adaptation"
+      ],
+      "tasks_passed": [
+        "codebase_adaptation"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T05:53:50.198876+00:00",
+      "finished_at": "2026-12-23T06:54:47.983961+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T07-26-13.867822Z_run-all",
+      "run_group_id": "2026-12-23T07-26-13.867822Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "sales_prediction"
+      ],
+      "tasks_passed": [
+        "sales_prediction"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T07:26:13.867841+00:00",
+      "finished_at": "2026-12-23T07:52:35.385957+00:00"
+    }
+  ]
+}

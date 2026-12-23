@@ -29,6 +29,7 @@ SYSTEM_DEFS = [
     ("icl", "ICL", "icl"),
     ("mem0", "Mem0", "mem0"),
     ("ace", "ACE", "ace"),
+    ("rika", "RIKA", "rika"),
     ("codex", "Codex", "codex"),
     ("claude-code", "Claude Code", "claude-code"),
 ]
