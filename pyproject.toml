@@ -48,6 +48,10 @@ mem0 = [
     "mem0ai>=0.1.0",
 ]
 
+rika = [
+    "rika @ git+https://github.com/RunRiotComeOn/RIKA.git",
+]
+
 # Web UI for human baseline collection
 web = [
     "fastapi>=0.111.0",
