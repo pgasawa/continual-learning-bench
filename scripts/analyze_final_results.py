@@ -33,6 +33,7 @@ DEFAULT_RUN_NAMES = {
     "icl-gpt-5.4",
     "icl-gemini-3-flash",
     "rika-gemini-3-flash",
+    "rika-gpt-5.4",
     "ace-gpt-5.4",
     "icl-gemini-3.1-pro-preview",
     "mem0-gpt-5.4",

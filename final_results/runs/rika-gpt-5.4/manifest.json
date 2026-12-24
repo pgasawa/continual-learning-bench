@@ -1,0 +1,292 @@
+{
+  "kind": "run_all_manifest",
+  "run_name": "rika-gpt-5.4",
+  "run_slug": "rika-gpt-5.4",
+  "run_group_id": "2026-12-22T15-53-56.153534Z_run-all",
+  "system": "rika",
+  "system_args": [
+    "--system.model",
+    "openai/gpt-5.4",
+    "--system.provider",
+    "openrouter",
+    "--system.action-effort",
+    "low",
+    "--system.rika-effort",
+    "none"
+  ],
+  "started_at": "2026-12-22T15:53:56.153551+00:00",
+  "finished_at": "2026-12-23T18:36:49.734775+00:00",
+  "status": "completed",
+  "poll_interval_ms": 2000,
+  "manifest_path": "final_results/runs/rika-gpt-5.4/manifest.json",
+  "final_results_dir": "final_results/runs/rika-gpt-5.4",
+  "logs_dir": "final_results/runs/rika-gpt-5.4/logs",
+  "current_batch_id": "2026-12-23T17-55-25.355882Z_run-all",
+  "tasks": [
+    {
+      "task": "blind_spectrum_monitoring",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T17:55:25.360118+00:00",
+      "finished_at": "2026-12-23T18:36:49.694635+00:00",
+      "exit_code": 0,
+      "duration_seconds": 2484.31,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/blind_spectrum_monitoring.log",
+      "live_manifest_path": "results/blind_spectrum_monitoring/live/2026-12-23T17-55-25.355882Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/blind_spectrum_monitoring.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/blind_spectrum_monitoring.json.gz",
+      "batch_id": "2026-12-23T17-55-25.355882Z_run-all",
+      "headline": {
+        "cumulative_gain": 10.48432,
+        "total_reward": 30.24402,
+        "mean_latency_seconds": 3.282697,
+        "total_cost_usd": 4.0839636
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/blind_spectrum_monitoring.json.gz"
+    },
+    {
+      "task": "codebase_adaptation",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T18:00:27.503830+00:00",
+      "finished_at": "2026-12-23T18:41:27.210756+00:00",
+      "exit_code": 0,
+      "duration_seconds": 2459.68,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/codebase_adaptation.log",
+      "live_manifest_path": "results/codebase_adaptation/live/2026-12-23T18-00-27.502966Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/codebase_adaptation.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/codebase_adaptation.json.gz",
+      "batch_id": "2026-12-23T18-00-27.502966Z_run-all",
+      "headline": {
+        "cumulative_gain": 4.14,
+        "total_reward": 13.39,
+        "mean_latency_seconds": 44.66586,
+        "total_cost_usd": 4.1106298
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/codebase_adaptation.json.gz"
+    },
+    {
+      "task": "cohort_studies",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T15:16:58.090103+00:00",
+      "finished_at": "2026-12-23T16:16:23.460346+00:00",
+      "exit_code": 0,
+      "duration_seconds": 3565.37,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/cohort_studies.log",
+      "live_manifest_path": "results/cohort_studies/live/2026-12-23T15-16-58.089260Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/cohort_studies.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/cohort_studies.json.gz",
+      "batch_id": "2026-12-23T15-16-58.089260Z_run-all",
+      "headline": {
+        "cumulative_gain": 0.276001,
+        "total_reward": 0.197553,
+        "mean_latency_seconds": 75.282927,
+        "total_cost_usd": 8.1154548
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/cohort_studies.json.gz"
+    },
+    {
+      "task": "database_exploration",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T05:14:59.406901+00:00",
+      "finished_at": "2026-12-23T06:51:51.238230+00:00",
+      "exit_code": 0,
+      "duration_seconds": 5811.81,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/database_exploration.log",
+      "live_manifest_path": "results/database_exploration/live/2026-12-23T05-14-59.405412Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/database_exploration.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/database_exploration.json.gz",
+      "batch_id": "2026-12-23T05-14-59.405412Z_run-all",
+      "headline": {
+        "cumulative_gain": 12.2532,
+        "total_reward": 18.6532,
+        "mean_latency_seconds": 24.362586,
+        "total_cost_usd": 5.4865944
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/database_exploration.json.gz"
+    },
+    {
+      "task": "exploitable_poker",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-22T17:51:22.735324+00:00",
+      "finished_at": "2026-12-22T21:44:14.497748+00:00",
+      "exit_code": 0,
+      "duration_seconds": 13971.87,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/exploitable_poker.log",
+      "live_manifest_path": "results/exploitable_poker/live/2026-12-22T17-51-22.733884Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/exploitable_poker.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/exploitable_poker.json.gz",
+      "batch_id": "2026-12-22T17-51-22.733884Z_run-all",
+      "headline": {
+        "cumulative_gain": 13.06,
+        "total_reward": 169.06,
+        "mean_latency_seconds": 48.676003,
+        "total_cost_usd": 4.5355086
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/exploitable_poker.json.gz"
+    },
+    {
+      "task": "sales_prediction",
+      "schedule": "default",
+      "status": "ok",
+      "started_at": "2026-12-23T09:10:10.625467+00:00",
+      "finished_at": "2026-12-23T10:36:36.944655+00:00",
+      "exit_code": 0,
+      "duration_seconds": 5186.31,
+      "log_path": "final_results/runs/rika-gpt-5.4/logs/sales_prediction.log",
+      "live_manifest_path": "results/sales_prediction/live/2026-12-23T09-10-10.623981Z_run-all/manifest.json",
+      "summary_path": "final_results/runs/rika-gpt-5.4/tasks/sales_prediction.json.gz",
+      "final_artifact_path": "final_results/runs/rika-gpt-5.4/tasks/sales_prediction.json.gz",
+      "batch_id": "2026-12-23T09-10-10.623981Z_run-all",
+      "headline": {
+        "cumulative_gain": 3.35306,
+        "total_reward": 8.80046,
+        "mean_latency_seconds": 120.173535,
+        "total_cost_usd": 5.3240228
+      },
+      "raw_summary_path": "final_results/runs/rika-gpt-5.4/tasks/sales_prediction.json.gz"
+    }
+  ],
+  "task_artifacts": null,
+  "task_artifacts_path": "final_results/runs/rika-gpt-5.4/task_artifacts.json.gz",
+  "batches": [
+    {
+      "batch_id": "2026-12-22T15-53-56.153534Z_run-all",
+      "run_group_id": "2026-12-22T15-53-56.153534Z_run-all",
+      "mode": "initial",
+      "tasks_run": [
+        "exploitable_poker"
+      ],
+      "tasks_passed": [],
+      "tasks_failed": [
+        "exploitable_poker"
+      ],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T15:53:56.153551+00:00",
+      "finished_at": "2026-12-22T16:04:16.978941+00:00"
+    },
+    {
+      "batch_id": "2026-12-22T16-48-09.923912Z_run-all",
+      "run_group_id": "2026-12-22T16-48-09.923912Z_run-all",
+      "mode": "overwrite_task",
+      "tasks_run": [
+        "exploitable_poker"
+      ],
+      "tasks_passed": [],
+      "tasks_failed": [
+        "exploitable_poker"
+      ],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T16:48:09.923934+00:00",
+      "finished_at": "2026-12-22T17:02:09.071244+00:00"
+    },
+    {
+      "batch_id": "2026-12-22T17-51-22.733884Z_run-all",
+      "run_group_id": "2026-12-22T17-51-22.733884Z_run-all",
+      "mode": "overwrite_task",
+      "tasks_run": [
+        "exploitable_poker"
+      ],
+      "tasks_passed": [
+        "exploitable_poker"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-22T17:51:22.733903+00:00",
+      "finished_at": "2026-12-22T21:44:14.587431+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T05-14-59.405412Z_run-all",
+      "run_group_id": "2026-12-23T05-14-59.405412Z_run-all",
+      "mode": "overwrite_task",
+      "tasks_run": [
+        "database_exploration"
+      ],
+      "tasks_passed": [
+        "database_exploration"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T05:14:59.405429+00:00",
+      "finished_at": "2026-12-23T06:51:51.294698+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T07-01-51.922963Z_run-all",
+      "run_group_id": "2026-12-23T07-01-51.922963Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "sales_prediction"
+      ],
+      "tasks_passed": [
+        "sales_prediction"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T07:01:51.922980+00:00",
+      "finished_at": "2026-12-23T08:26:51.650312+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T09-10-10.623981Z_run-all",
+      "run_group_id": "2026-12-23T09-10-10.623981Z_run-all",
+      "mode": "overwrite_task",
+      "tasks_run": [
+        "sales_prediction"
+      ],
+      "tasks_passed": [
+        "sales_prediction"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T09:10:10.624001+00:00",
+      "finished_at": "2026-12-23T10:36:36.985579+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T18-00-27.502966Z_run-all",
+      "run_group_id": "2026-12-23T18-00-27.502966Z_run-all",
+      "mode": "overwrite-task",
+      "tasks_run": [
+        "codebase_adaptation"
+      ],
+      "tasks_passed": [
+        "codebase_adaptation"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T18:00:27.502984+00:00",
+      "finished_at": "2026-12-23T18:41:27.270229+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T12-06-22.238342Z_run-all",
+      "run_group_id": "2026-12-23T12-06-22.238342Z_run-all",
+      "mode": "append",
+      "tasks_run": [
+        "blind_spectrum_monitoring"
+      ],
+      "tasks_passed": [
+        "blind_spectrum_monitoring"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T12:06:22.238359+00:00",
+      "finished_at": "2026-12-23T14:42:07.855314+00:00"
+    },
+    {
+      "batch_id": "2026-12-23T17-55-25.355882Z_run-all",
+      "run_group_id": "2026-12-23T17-55-25.355882Z_run-all",
+      "mode": "overwrite_task",
+      "tasks_run": [
+        "blind_spectrum_monitoring"
+      ],
+      "tasks_passed": [
+        "blind_spectrum_monitoring"
+      ],
+      "tasks_failed": [],
+      "tasks_skipped": [],
+      "started_at": "2026-12-23T17:55:25.355901+00:00",
+      "finished_at": "2026-12-23T18:36:49.734775+00:00"
+    }
+  ]
+}
